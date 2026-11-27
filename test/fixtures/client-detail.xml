@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<amp:amp_client_detail version="1" xmlns:amp="http://www.airwave.com">
+  <client mac="62:F2:4A:9A:1B:3C">
+    <ap id="10">TEST-AP-10</ap>
+    <association id="2">
+      <ap id="10">TEST-AP-10</ap>
+      <bytes_used>2048</bytes_used>
+      <connect_time>1795150000</connect_time>
+      <radio_mode>ax</radio_mode>
+      <rssi>40</rssi>
+      <ssid>Corp</ssid>
+      <username>jdoe</username>
+      <vlan>20</vlan>
+    </association>
+    <association id="1">
+      <ap id="11">TEST-AP-11</ap>
+      <bytes_used>1024</bytes_used>
+      <connect_time>2026-11-19T08:00:00Z</connect_time>
+      <disconnect_time>2026-11-19T09:00:00Z</disconnect_time>
+      <ssid>Corp</ssid>
+      <username>jdoe</username>
+      <vlan>20</vlan>
+    </association>
+    <device_type>phone</device_type>
+    <ssid>Corp</ssid>
+    <username>jdoe</username>
+    <vendor>Example Vendor</vendor>
+    <vlan>20</vlan>
+  </client>
+</amp:amp_client_detail>

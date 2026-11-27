@@ -1,0 +1,56 @@
+.airwave-badge {
+  display: inline-block;
+  padding: 0 .5em;
+  border-radius: .25em;
+  font-size: .9em;
+  color: @text-color-inverted;
+  background: @gray-light;
+
+  &.up { background: @color-ok; }
+  &.down { background: @color-critical; }
+  &.maintenance { background: @color-warning; }
+  &.unknown { background: @gray-light; color: @text-color; }
+}
+
+.airwave-hint {
+  padding: .5em 1em;
+  border-left: .3em solid @color-warning;
+}
+
+.airwave-note {
+  color: @text-color-light;
+}
+
+.airwave-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  margin: 1em 0;
+
+  .airwave-tile {
+    display: flex;
+    flex-direction: column;
+    min-width: 9em;
+    padding: .75em 1em;
+    border: 1px solid @gray-lighter;
+    border-radius: .3em;
+    text-decoration: none;
+
+    strong { font-size: 1.8em; }
+    &.problem { border-color: @color-critical; strong { color: @color-critical; } }
+  }
+}
+
+table.airwave-table {
+  width: 100%;
+}
+
+table.airwave-table th {
+  a, a:visited, .icon {
+    color: inherit;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}

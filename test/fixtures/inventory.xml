@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<amp:amp_ap_list version="1" xmlns:amp="http://www.airwave.com">
+  <ap id="10">
+    <client_count>2</client_count>
+    <controller_id>5</controller_id>
+    <device_category>thin_ap</device_category>
+    <firmware>8.12.0.5</firmware>
+    <folder id="2">Campus</folder>
+    <fqdn>ap10.example.test</fqdn>
+    <group id="3">Test Site</group>
+    <is_remote_ap>false</is_remote_ap>
+    <is_up>true</is_up>
+    <lan_ip>192.0.2.10</lan_ip>
+    <lan_mac>00:11:22:33:44:55</lan_mac>
+    <last_contacted>1795156831</last_contacted>
+    <last_reboot>1792877901</last_reboot>
+    <mfgr>Aruba</mfgr>
+    <model id="100">AP 515</model>
+    <monitor_only>true</monitor_only>
+    <name>TEST-AP-10</name>
+    <operating_mode>ap</operating_mode>
+    <planned_maintenance_mode>false</planned_maintenance_mode>
+    <radio index="1">
+      <channel>0</channel>
+      <display_channel>11</display_channel>
+      <display_enabled>true</display_enabled>
+      <display_transmit_power>25 dBm</display_transmit_power>
+      <enabled>true</enabled>
+      <operational_mode>n</operational_mode>
+      <radio_interface>2</radio_interface>
+      <radio_mac>00:11:22:33:44:60</radio_mac>
+      <radio_type>bgn</radio_type>
+      <transmit_power>0 dBm</transmit_power>
+    </radio>
+    <reboot_count>4</reboot_count>
+    <serial_number>TESTSERIAL10</serial_number>
+    <snmp_uptime>86400</snmp_uptime>
+    <syscontact>IT Service Desk</syscontact>
+    <syslocation>Planer mill, east wall</syslocation>
+    <upstream_device_id>77</upstream_device_id>
+    <upstream_port_index>14</upstream_port_index>
+  </ap>
+  <ap id="5">
+    <device_category>controller</device_category>
+    <folder id="2">Campus</folder>
+    <group id="3">Test Site</group>
+    <is_up>true</is_up>
+    <lan_ip>192.0.2.5</lan_ip>
+    <model id="200">Instant Virtual Controller</model>
+    <name>TEST-CTRL</name>
+    <serial_number>TESTSERIAL10</serial_number>
+  </ap>
+</amp:amp_ap_list>

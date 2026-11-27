@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<amp:amp_ap_detail version="1" xmlns:amp="http://www.airwave.com">
+  <ap id="10">
+    <is_up>true</is_up>
+    <radio index="1">
+      <bw>12.500</bw>
+      <client id="12345678">
+        <assoc_stat>true</assoc_stat>
+        <auth_stat>true</auth_stat>
+        <bw>1.250</bw>
+        <device_type>phone</device_type>
+        <ipv4>192.0.2.100</ipv4>
+        <ipv6>--</ipv6>
+        <name>test-client</name>
+        <radio_mac>00:11:22:33:44:60</radio_mac>
+        <radio_mode>n</radio_mode>
+        <role>employee</role>
+        <rssi>42</rssi>
+        <signal>-53</signal>
+        <snr>45</snr>
+        <vendor>Example Vendor</vendor>
+      </client>
+      <neighbor_ap id="11">
+        <channel>11</channel>
+        <last_discovered>1795156500</last_discovered>
+        <name>NEIGHBOR-AP</name>
+        <neighbor_mode>11n</neighbor_mode>
+        <neighbor_type>managed</neighbor_type>
+        <radio_mac>00:11:22:33:44:61</radio_mac>
+        <rssi>25</rssi>
+        <security>wpa2</security>
+        <signal>-70</signal>
+        <snr>25</snr>
+        <ssid>Test</ssid>
+        <vendor>Aruba</vendor>
+      </neighbor_ap>
+    </radio>
+  </ap>
+</amp:amp_ap_detail>

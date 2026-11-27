@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<amp:amp_folder_list version="1" xmlns:amp="http://www.airwave.com">
+  <folder id="1"><name>Top</name><client_count>40</client_count><up>12</up><down>1</down><mismatch>0</mismatch><bandwidth_in>1500.5</bandwidth_in><bandwidth_out>320</bandwidth_out><vpn_client_count>3</vpn_client_count></folder>
+  <folder id="2"><name>Mill</name><parent_id>1</parent_id><up>5</up><down>0</down></folder>
+  <folder id="3"><name>Loop</name><parent_id>3</parent_id></folder>
+</amp:amp_folder_list>

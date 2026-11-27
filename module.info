@@ -1,0 +1,9 @@
+Name: AirWave
+Version: 0.3.0
+Requires:
+  Libraries: icinga-php-library (>=0.14.0), icinga-php-thirdparty (>=0.12.0)
+Description: Aruba AirWave inventory and client visibility for Icinga
+ A background daemon polls the AirWave XML API into PostgreSQL. The module
+ provides searchable site, folder, device and client views, on-demand client
+ lookups, a Director import source, an Icinga DB host detail extension and
+ DB-backed check commands.

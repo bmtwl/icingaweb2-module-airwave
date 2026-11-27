@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<amp:amp_client_search version="1" xmlns:amp="http://www.airwave.com">
+  <record id="12345678">
+    <client_name ascii_value="test-client" display_value="test-client" sort_value="test-client">test-client</client_name>
+    <lan_ips ascii_value="192.0.2.100" display_value="192.0.2.100"><content>192.0.2.100</content><sort_value>192.0.2.100</sort_value></lan_ips>
+    <last_ap_id ascii_value="10" display_value="TEST-AP-10" sort_value="10">10</last_ap_id>
+    <mac ascii_value="62:F2:4A:9A:1B:3C" display_value="62:F2:4A:9A:1B:3C" sort_value="62:F2:4A:9A:1B:3C">62:F2:4A:9A:1B:3C</mac>
+    <ssid ascii_value="Corp" display_value="Corp" sort_value="Corp">Corp</ssid>
+    <username ascii_value="jdoe" display_value="jdoe" sort_value="jdoe">jdoe</username>
+    <vlan ascii_value="20" display_value="20" sort_value="20">20</vlan>
+  </record>
+  <record id="999">
+    <mac ascii_value="00:00:00:00:00:01">00:00:00:00:00:01</mac>
+  </record>
+</amp:amp_client_search>
