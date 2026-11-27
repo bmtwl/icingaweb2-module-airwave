@@ -155,7 +155,7 @@ The Icinga DB host page matches devices in this order:
 - `tools/awprobe.py` is the AirWave API probe; see `tools/README-awprobe.md`. Its output
   files are git-ignored because they contain real client data.
 
-## Conventions shared with the starlink module
+## Conventions shared with the [starlink module](https://github.com/bmtwl/icingaweb2-module-starlink)
 
 | Topic | Convention |
 |---|---|
