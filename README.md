@@ -141,14 +141,6 @@ The Icinga DB host page matches devices in this order:
 2. host name equal to the AirWave name or FQDN
 3. host address equal to the device IP
 
-## Not included
-
-- **VisualRF** (`visualrf/location.xml`): left out by request.
-- **Rogue AP detail** (`rogue_detail.xml`) and **reports** (`latest_report.xml`): there are
-  no captured responses yet, and `rogue_detail` needs ids from an unknown list endpoint.
-  The rogue *count* is available now through `check airwave` and the Overview. Capture
-  real responses with `tools/awprobe.py rogue-detail --id …` / `report --id …` to build these.
-
 ## Development
 
 - `php test/run.php` runs the parser tests. They need php-cli only, not Icinga.
